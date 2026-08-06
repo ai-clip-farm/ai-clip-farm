@@ -47,7 +47,7 @@ slowapi==0.1.10
 
 # ---- Monitoring ----
 prometheus-client==0.21.1
-prometheus-fastapi-instrumentator==7.0.0
+prometheus-fastapi-instrumentator==8.1.0
 
 # ---- Utilities ----
 # Loosened from an exact pin: the anthropic SDK bundles its own httpx
