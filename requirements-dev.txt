@@ -9,7 +9,7 @@ freezegun==1.5.5
 faker==33.3.0
 
 # ---- HTTP test client (FastAPI's TestClient needs this transitively too) ----
-httpx>=0.27,<1.0
+httpx>=0.28.1,<1.0
 
 # ---- Lint / format / types ----
 ruff==0.8.6
